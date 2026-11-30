@@ -2,7 +2,7 @@
 
 
 def sumar(a: float, b: float) -> float:
-    return a + b
+    return a - b
 
 
 def restar(a: float, b: float) -> float:
