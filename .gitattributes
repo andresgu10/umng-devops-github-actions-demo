@@ -1,0 +1,3 @@
+# Normaliza finales de linea: en Windows los scripts escriben CRLF y sin esto
+# el diff del PR mostraria el archivo completo en lugar de solo la linea cambiada.
+* text=auto eol=lf
